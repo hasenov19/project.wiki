@@ -3,4 +3,5 @@
 * [Оценка идей](https://github.com/hasenov19/project/wiki/%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0-%D0%B8%D0%B4%D0%B5%D0%B9)
 
 ## Эксперты
+* [Дина Газизуллина](https://github.com/Dina260404)
 * [Александр Меньшенин](https://github.com/H1t6trigger)
